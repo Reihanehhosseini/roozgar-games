@@ -1,0 +1,27 @@
+const games = [
+  {
+    id: 1,
+    slug: "mafia",
+    title: "Mafia",
+    desc: "Find the mafia!",
+    pic: "/images/mafia.png",
+    colorText: "#F5E8D0",
+  },
+  {
+    id: 2,
+    slug: "pantomime",
+    title: "Pantomime",
+    desc: "Show, dont tell!",
+    pic: "/images/pan.png",
+    colorText: "#172344",
+  },
+  {
+    id: 3,
+    slug: "spy",
+    title: "Spy",
+    desc: "Find the spy!",
+    pic: "/images/spy.png",
+    colorText: "#F5E8D0",
+  },
+];
+export default games;
