@@ -1,5 +1,38 @@
 @import "tailwindcss";
 
+@keyframes mafia-float {
+  0%, 100% { transform: translateY(0) rotate(-1deg); }
+  50% { transform: translateY(-7px) rotate(1deg); }
+}
+
+@keyframes mafia-pop {
+  0% { opacity: 0; transform: translateY(18px) scale(.96); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.mafia-scene {
+  background: radial-gradient(ellipse at 18% 18%, #d57b66 0, transparent 36%), radial-gradient(ellipse at 88% 78%, #6678b5 0, transparent 38%), linear-gradient(145deg, #262344, #422f54 52%, #263b59);
+}
+.mafia-sparkles {
+  opacity: .35;
+  background-image: radial-gradient(#ffe69a 1.5px, transparent 1.5px), radial-gradient(#fff 1px, transparent 1px);
+  background-position: 0 0, 27px 31px;
+  background-size: 58px 58px, 71px 71px;
+  mask-image: linear-gradient(120deg, #000, transparent 78%);
+}
+.mafia-panel { background: linear-gradient(145deg, #fff8e9, #f8dfb5); animation: mafia-pop .45s ease-out both; }
+.mafia-title { background: linear-gradient(130deg, #59416f, #293956 72%, #a34f4d); animation: mafia-float 4s ease-in-out infinite; }
+.mafia-inset { background: linear-gradient(135deg, #fffaf0, #f4dfbf); }
+.mafia-player-row { background: #fffaf0; transition: transform .2s ease, box-shadow .2s ease; }
+.mafia-player-row:hover { transform: translateX(-3px); box-shadow: 0 4px 0 #e4c393; }
+.mafia-button { background: linear-gradient(130deg, #ffca52, #f07850 70%, #d64d58); transition: transform .18s ease, filter .18s ease, box-shadow .18s ease; }
+.mafia-button:hover:not(:disabled) { transform: translateY(-2px); filter: saturate(1.15); }
+.mafia-card { animation: mafia-pop .35s ease-out both; }
+@media (prefers-reduced-motion: reduce) {
+  .mafia-panel, .mafia-title, .mafia-card { animation: none; }
+  .mafia-player-row, .mafia-button { transition: none; }
+}
+
 :root {
   --background: #ffffff;
   --foreground: #171717;

@@ -114,7 +114,7 @@ export default function Splash() {
       ref={container}
       className="relative isolate flex min-h-screen w-full flex-col items-center overflow-hidden bg-[#55A6D8] bg-[url(/images/bg-lightblue.PNG)] bg-cover bg-center px-5 pb-8 pt-10 text-center sm:pt-12"
     >
-      <div className="pointer-events-none absolute inset-0 -z-10 bg-gradient-to-b from-[#1687C9]/15 via-[#55A6D8]/10 to-[#153E75]/25" />
+      <div className="pointer-events-none absolute inset-0 -z-10 bg-linear-to-b from-[#1687C9]/15 via-[#55A6D8]/10 to-[#153E75]/25" />
       <div className="splash-glow pointer-events-none absolute -left-20 top-[22%] -z-10 h-64 w-64 rounded-full bg-[#FFE17B]/50 blur-3xl sm:left-[8%]" />
       <div className="splash-glow pointer-events-none absolute -right-24 bottom-[12%] -z-10 h-72 w-72 rounded-full bg-[#B6EBFF]/60 blur-3xl sm:right-[8%]" />
 
@@ -132,7 +132,7 @@ export default function Splash() {
         <span className="text-[#FFE078]">&bull;</span> Mafia
       </h1>
 
-      <div className="relative z-10 mt-3 rounded-full border-2 border-[#FFE7A4] bg-gradient-to-b from-[#315B89] to-[#17375F] px-7 py-2.5 shadow-[0_6px_0_#10294A,0_12px_20px_rgba(17,45,77,0.25)] sm:px-10 sm:py-3">
+      <div className="relative z-10 mt-3 rounded-full border-2 border-[#FFE7A4] bg-linear-to-b from-[#315B89] to-[#17375F] px-7 py-2.5 shadow-[0_6px_0_#10294A,0_12px_20px_rgba(17,45,77,0.25)] sm:px-10 sm:py-3">
         <span className="font-myfont2 text-4xl text-[#FFE49A] drop-shadow-[0_3px_0_#10294A] sm:text-5xl">
           Roozegar
         </span>
@@ -157,7 +157,7 @@ export default function Splash() {
 
       <Link
         href="/home"
-        className="splash-cta group relative z-10 mt-5 inline-flex min-h-14 items-center justify-center gap-3 rounded-full border-[3px] border-[#FFF0B7] bg-gradient-to-b from-[#FFE064] via-[#FFB923] to-[#F47B0B] px-9 py-3 text-lg font-black text-white shadow-[0_7px_0_#B75F0A,0_15px_22px_rgba(35,52,67,0.28),inset_0_2px_4px_rgba(255,255,255,0.65)] transition duration-200 hover:-translate-y-1 hover:brightness-110 hover:shadow-[0_10px_0_#B75F0A,0_18px_24px_rgba(35,52,67,0.3)] active:translate-y-1 active:shadow-[0_3px_0_#B75F0A]"
+        className="splash-cta group relative z-10 mt-5 inline-flex min-h-14 items-center justify-center gap-3 rounded-full border-[3px] border-[#FFF0B7] bg-linear-to-b from-[#FFE064] via-[#FFB923] to-[#F47B0B] px-9 py-3 text-lg font-black text-white shadow-[0_7px_0_#B75F0A,0_15px_22px_rgba(35,52,67,0.28),inset_0_2px_4px_rgba(255,255,255,0.65)] transition duration-200 hover:-translate-y-1 hover:brightness-110 hover:shadow-[0_10px_0_#B75F0A,0_18px_24px_rgba(35,52,67,0.3)] active:translate-y-1 active:shadow-[0_3px_0_#B75F0A]"
       >
         <span
           className="transition-transform duration-200 group-hover:translate-x-1"
