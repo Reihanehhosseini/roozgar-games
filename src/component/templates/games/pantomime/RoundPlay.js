@@ -78,12 +78,12 @@ export default function RoundPlay({
         </div>
 
         <Image
-          src="/images/IMG_0886.png"
+          src="/images/5-bgremove.png"
           alt="Roozegar mascot"
           width={250}
           height={250}
           priority
-          className="relative z-10 -mb-12 mt-2 h-56 w-56 object-contain drop-shadow-[0_10px_10px_rgba(17,52,83,0.28)] sm:h-64 sm:w-64"
+          className="relative z-10 -mb-8 mt-2 h-56 w-56 object-contain drop-shadow-[0_10px_10px_rgba(17,52,83,0.28)] sm:h-64 sm:w-64"
         />
 
         <section className="relative z-20 flex gap-4 min-h-52 w-full flex-col items-center rounded-[2.5rem] border-[5px] border-[#E9B96F] bg-linear-to-b from-[#FFF9EA] via-[#FFF1D7] to-[#F9DFAF] px-5 pb-6 pt-4 shadow-[inset_0_3px_8px_rgba(255,255,255,0.95),0_8px_0_#C88B4A,0_18px_28px_rgba(20,58,88,0.25)] sm:px-7">

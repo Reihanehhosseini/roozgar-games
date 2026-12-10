@@ -90,13 +90,13 @@ export default function GameOver({ teamScores, onRestart }) {
       {/* Mascot */}
       <div
         ref={mascotRef}
-        className="relative z-10 -mb-5 flex h-67.5 w-full max-w-82.5 items-center justify-center"
+        className="relative z-10 -mb-10 flex h-80 w-full max-w-82.5 items-center justify-center"
       >
         <Image
-          src="/images/IMG_1055.PNG"
+          src="/images/IMG_1366.PNG"
           alt="Rozegar mascot"
-          width={480}
-          height={480}
+          width={550}
+          height={550}
           priority
           className="h-full w-full object-contain drop-shadow-[0_15px_15px_rgba(25,54,85,0.25)]"
         />
@@ -105,7 +105,7 @@ export default function GameOver({ teamScores, onRestart }) {
       {/* Game Over title */}
       <div
         ref={titleRef}
-        className="relative z-20 -mt-1 w-full max-w-sm -rotate-2 rounded-[25px] border-4 border-[#FFD34A] bg-[#243F68] px-5 py-4 text-center shadow-[0_8px_0_#183252]"
+        className="relative z-20  w-full max-w-sm -rotate-2 rounded-[25px] border-4 border-[#FFD34A] bg-[#243F68] px-5 py-4 text-center shadow-[0_8px_0_#183252]"
       >
         <h1 className="text-4xl font-black tracking-wide text-white drop-shadow-md">
           Game Over!

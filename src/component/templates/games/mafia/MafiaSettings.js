@@ -73,7 +73,7 @@ export default function MafiaSettings({ players, setPlayers, onStart }) {
                   onChange={(event) => setPlayerName(event.target.value)}
                   onKeyDown={handleKeyDown}
                   placeholder="Enter player name..."
-                  className="min-w-0 flex-1 rounded-2xl border-2 border-[#e8c99d] bg-white/80 px-3 py-3 text-sm font-bold text-[#342a46] outline-none placeholder:text-[#a69a85] focus:border-[#f68a08]"
+                  className="min-w-0 flex-1 font-persianFont rounded-2xl border-2 border-[#e8c99d] bg-white/80 px-3 py-3 text-sm font-bold text-[#342a46] outline-none placeholder:text-[#a69a85] focus:border-[#f68a08]"
                 />
 
                 <button
@@ -115,7 +115,7 @@ export default function MafiaSettings({ players, setPlayers, onStart }) {
                           {index + 1}
                         </span>
 
-                        <span className="font-bold text-[#26486B]">
+                        <span className="font-bold text-[#26486B] font-persianFont">
                           {player}
                         </span>
                       </div>

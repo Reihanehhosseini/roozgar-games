@@ -35,7 +35,7 @@ export default function Logo() {
           &#10022;
         </span>
       </div>
-      <p className="mt-9 text-xs font-bold tracking-wide text-[#254C73] sm:text-sm">
+      <p className="mt-9 text-xs font-bold tracking-wide text-[#254C73] sm:text-sm sm:mt-25">
         Pick a game, gather your friends, and let the fun begin!
       </p>
     </section>

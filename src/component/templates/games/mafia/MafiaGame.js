@@ -1,17 +1,22 @@
 ﻿"use client";
 
 import { useState } from "react";
+import { useRouter } from "next/navigation";
 import { IoClose } from "react-icons/io5";
+
 import MafiaSettings from "./MafiaSettings";
 import GameSummaryModal from "./GameSummaryModal";
 import RoleReveal from "./RoleReveal";
 import MafiaCountdown from "./MafiaCountdown";
 import PlayerRoles from "./PlayerRoles";
-import getMafiaCount from "@/utils/mafia/getMafiaCount";
-import assignRoles from "@/utils/mafia/assignRoles";
 import MafiaGameOver from "./MafiaGameOver";
 
+import getMafiaCount from "@/utils/mafia/getMafiaCount";
+import assignRoles from "@/utils/mafia/assignRoles";
+
 export default function MafiaGame() {
+  const router = useRouter();
+
   const [players, setPlayers] = useState([]);
   const [showSummary, setShowSummary] = useState(false);
   const [assignedPlayers, setAssignedPlayers] = useState(null);
@@ -22,15 +27,40 @@ export default function MafiaGame() {
   const mafiaCount = getMafiaCount(players.length);
   const citizenCount = players.length - mafiaCount;
 
+  // خروج و پاک کردن تمام اطلاعات بازی
+  const handleExit = () => {
+    setPlayers([]);
+    setShowSummary(false);
+    setAssignedPlayers(null);
+    setGameStarted(false);
+    setShowCountdown(false);
+    setGameResult(null);
+
+    router.replace("/home");
+  };
+
+  // دکمه خروج مشترک برای تمام مراحل بازی
+  const withExitButton = (content) => (
+    <>
+      <button
+        type="button"
+        onClick={handleExit}
+        className="fixed left-4 top-4 z-9999 flex items-center gap-2 rounded-full px-4 py-2.5 text-sm font-black text-white transition hover:-translate-y-0.5 hover:bg-[#315B89] active:translate-y-1 active:shadow-none"
+      >
+        <IoClose className="text-xl" size={24}/>
+      </button>
+
+      {content}
+    </>
+  );
+
   const handleStart = () => {
     if (players.length < 6) return;
-
     setShowSummary(true);
   };
 
   const handleConfirm = () => {
     const result = assignRoles(players);
-
     setAssignedPlayers(result);
     setShowSummary(false);
   };
@@ -44,6 +74,7 @@ export default function MafiaGame() {
     setShowCountdown(false);
     setGameStarted(true);
   };
+
   const handleGameOver = (result) => {
     setGameResult(result);
   };
@@ -58,39 +89,35 @@ export default function MafiaGame() {
   };
 
   if (assignedPlayers && !showCountdown && !gameStarted) {
-    return (
-      <RoleReveal players={assignedPlayers} onComplete={handleGameStart} />
+    return withExitButton(
+      <RoleReveal players={assignedPlayers} onComplete={handleGameStart} />,
     );
   }
 
   if (showCountdown) {
-    return <MafiaCountdown onComplete={handleCountdownComplete} />;
+    return withExitButton(
+      <MafiaCountdown onComplete={handleCountdownComplete} />,
+    );
   }
+
   if (gameResult) {
-    return (
+    return withExitButton(
       <MafiaGameOver
         players={gameResult.players}
         winner={gameResult.winner}
         onNewGame={handleNewGame}
-      />
+      />,
     );
   }
 
   if (gameStarted) {
-    return (
-      <PlayerRoles players={assignedPlayers} onGameOver={handleGameOver} />
+    return withExitButton(
+      <PlayerRoles players={assignedPlayers} onGameOver={handleGameOver} />,
     );
   }
 
-  return (
+  return withExitButton(
     <main>
-      <div className="w-full flex absolute justify-start px-5 items-center top-5 z-100">
-        <div className=" w-8 h-8 flex items-center justify-center rounded-full  ">
-          <button>
-            <IoClose className="fill-white" size={30} />
-          </button>
-        </div>
-      </div>
       <MafiaSettings
         players={players}
         setPlayers={setPlayers}
@@ -106,6 +133,6 @@ export default function MafiaGame() {
           onClose={() => setShowSummary(false)}
         />
       )}
-    </main>
+    </main>,
   );
 }

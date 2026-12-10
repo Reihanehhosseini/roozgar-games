@@ -74,7 +74,7 @@ export default function SpyGame() {
       <div className="w-full flex absolute justify-start px-5 items-center top-5 z-100">
         <div className=" w-8 h-8 flex items-center justify-center rounded-full  ">
           <button onClick={goToHome}>
-            <IoClose className="fill-white" size={30}/>
+            <IoClose className="fill-white" size={30} />
           </button>
         </div>
       </div>
@@ -110,14 +110,17 @@ export default function SpyGame() {
         <div className="relative flex min-h-screen flex-col items-center justify-center gap-6 bg-[url(/images/bglight.PNG)] bg-no-repeat bg-cover bg-center">
           <div className="absolute' w-60 h-60 bg-[#fae4c4] drop-shadow-[1px_1px_3px_#F5E8D0] rounded-full absolute top-50"></div>
           <Image
-            src="/images/spycat.png"
+            src="/images/IMG_1367.PNG"
             alt="spy"
-            width={200}
-            height={200}
-            className="absolute z-10 top-57 left-25"
+            width={250}
+            height={250}
+            className="absolute z-10 top-30 left-18"
           />
           <h1 className="text-4xl font-bold text-button mt-30">GAME OVER!</h1>
-          <button onClick={playAgain} className="px-7 py-2 items-center justify-center rounded-xl border-[#FFE17B] bg-linear-to-b from-[#FFD34A] via-[#FFB21B] to-[#F68A08] shadow-[0_4px_0_#BD690C,0_15px_15px_rgba(90,50,0,0.2)] p-3 font-bold text-white">
+          <button
+            onClick={playAgain}
+            className="px-7 py-2 items-center justify-center rounded-xl border-[#FFE17B] bg-linear-to-b from-[#FFD34A] via-[#FFB21B] to-[#F68A08] shadow-[0_4px_0_#BD690C,0_15px_15px_rgba(90,50,0,0.2)] p-3 font-bold text-white"
+          >
             Refresh
           </button>
         </div>

@@ -55,7 +55,8 @@ export default function WordReveal({
             disabled={!canChangeWord}
             className="min-h-12 w-full rounded-full border-2 border-[#ADCBE1] bg-linear-to-b from-[#315B89] to-[#17375F] px-4 py-3 text-base font-extrabold text-white shadow-[0_5px_0_#10294A,0_8px_14px_rgba(30,55,80,0.2)] transition-all hover:brightness-110 active:translate-y-1 active:shadow-[0_2px_0_#10294A] disabled:cursor-not-allowed disabled:opacity-45"
           >
-            ↻ Change Word
+            <span className="mr-2 text-2xl">↻</span>
+            Change Word
           </button>
         </div>
         <p className="relative z-10 mt-5 text-[10px] font-black tracking-[0.25em] text-[#254C73]/70">
