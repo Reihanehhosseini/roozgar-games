@@ -29,7 +29,7 @@ export default function PantomimeSettingsModal({ onStart }) {
       <div className="pointer-events-none absolute inset-0 bg-linear-to-br from-sky-300/10 via-transparent to-[#EAF5FF]/30" />
       <div className="relative z-10 w-full max-w-md  sm:pt-28">
         <section className="relative rounded-[2.4rem] border-[5px] border-[#F5C56C] bg-[#FFF4DE] px-5 pb-6 pt-20 shadow-[0_10px_0_#C78942,0_22px_35px_rgba(22,66,100,0.25)] sm:px-7 sm:pt-24">
-          <div className="absolute -top-1 left-1/2 flex min-h-18 w-[calc(100%+1.25rem)] -translate-x-1/2 -rotate-1 items-center justify-center rounded-4xl border-4 border-[#FFE39A] bg-linear-to-br from-[#294F80] via-[#193B68] to-[#102B52] px-4 shadow-[0_7px_0_#9A652A,0_12px_18px_rgba(24,52,82,0.25)] sm:min-h-20">
+          <div className="animation-title absolute -top-1 left-1/2 flex min-h-18 w-[calc(100%+1.25rem)] -translate-x-1/2 -rotate-1 items-center justify-center rounded-4xl border-4 border-[#FFE39A] bg-linear-to-br from-[#294F80] via-[#193B68] to-[#102B52] px-4 shadow-[0_7px_0_#9A652A,0_12px_18px_rgba(24,52,82,0.25)] sm:min-h-20">
             <span className="text-2xl font-black tracking-wide text-[#FFF8E8] [text-shadow:0_3px_0_#122D50] sm:text-3xl">
               ✦ Game Settings ✦
             </span>

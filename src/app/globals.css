@@ -28,6 +28,7 @@
 .mafia-button { background: linear-gradient(130deg, #ffca52, #f07850 70%, #d64d58); transition: transform .18s ease, filter .18s ease, box-shadow .18s ease; }
 .mafia-button:hover:not(:disabled) { transform: translateY(-2px); filter: saturate(1.15); }
 .mafia-card { animation: mafia-pop .35s ease-out both; }
+.animation-title{animation: mafia-float 4s ease-in-out infinite;}
 @media (prefers-reduced-motion: reduce) {
   .mafia-panel, .mafia-title, .mafia-card { animation: none; }
   .mafia-player-row, .mafia-button { transition: none; }

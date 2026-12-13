@@ -17,6 +17,14 @@ const games = [
   },
   {
     id: 3,
+    slug: "wink",
+    title: "Wink Murder",
+    desc: "Mystery, Wink, Catch, Survive",
+    pic: "/images/wink.jpg",
+    colorText: "#172344",
+  },
+  {
+    id: 4,
     slug: "spy",
     title: "Spy",
     desc: "Find the spy!",

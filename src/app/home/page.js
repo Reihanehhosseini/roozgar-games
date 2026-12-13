@@ -28,7 +28,7 @@ export default function Home() {
           <span className="h-2 w-2 rounded-full bg-[#FFAB25] shadow-[0_0_0_4px_rgba(255,171,37,0.18)]" />
         </div>
 
-        <div className="flex w-full items-center justify-center gap-3 sm:gap-5 perspective-[1100px]">
+        <div className="flex w-full items-center flex-wrap justify-center gap-3 sm:gap-5 perspective-[1100px]">
           {games.map((game) => {
             return (
               <div
