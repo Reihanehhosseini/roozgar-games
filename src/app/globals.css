@@ -20,6 +20,7 @@
   background-size: 58px 58px, 71px 71px;
   mask-image: linear-gradient(120deg, #000, transparent 78%);
 }
+.button-color { background: linear-gradient(145deg, #FFD34A, #F68A08) ; box-shadow:0 5px 0 #f18912,0 10px 15px rgba(214, 118, 0, 0.933) ;}
 .mafia-panel { background: linear-gradient(145deg, #fff8e9, #f8dfb5); animation: mafia-pop .45s ease-out both; }
 .mafia-title { background: linear-gradient(130deg, #59416f, #293956 72%, #a34f4d); animation: mafia-float 4s ease-in-out infinite; }
 .mafia-inset { background: linear-gradient(135deg, #fffaf0, #f4dfbf); }
@@ -32,11 +33,14 @@
 @media (prefers-reduced-motion: reduce) {
   .mafia-panel, .mafia-title, .mafia-card { animation: none; }
   .mafia-player-row, .mafia-button { transition: none; }
+
 }
 
 :root {
   --background: #ffffff;
   --foreground: #171717;
+
+   
 }
 
 
@@ -47,6 +51,9 @@
   --color-text:#f0ce8d;
   --color-button:#172344;
   --color-orange:#ff6900;
+  --color-bg-orange:#F68A08;
+  --color-shadow:#D68B0D;
+  --color-border-orange:#FFD34A;
   --font-myfont: var(--font-myfont);
   --font-myfont2: var(--font-myfont2);
   --font-persianFont: var(--font-persianFont);

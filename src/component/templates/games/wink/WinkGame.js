@@ -200,7 +200,7 @@ export default function WinkGame() {
         <Link
           href="/home"
           onClick={handleExit}
-          className="fixed left-4 top-4 z-200 flex h-11 w-11 items-center justify-center rounded-full border-2 border-[#FFE39A] bg-[#294F80] text-3xl font-bold text-white shadow-[0_4px_0_#713d3e] transition hover:brightness-110 active:translate-y-1"
+          className="fixed left-4 top-4 z-200 flex h-11 w-11 items-center justify-center rounded-full  text-3xl font-bold text-white  transition hover:brightness-110 active:translate-y-1"
           aria-label="Exit game"
         >
           ×
@@ -256,7 +256,7 @@ export default function WinkGame() {
             </p>
 
             <img
-              src="/images/IMG_1368.JPG"
+              src="/images/3.jpg"
               alt="روزگار"
               className="mx-auto mb-5 h-32 w-32 rounded-full border-4 border-[#FFE39A] object-cover shadow-lg"
             />

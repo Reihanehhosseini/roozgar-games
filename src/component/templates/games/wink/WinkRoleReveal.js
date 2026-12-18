@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useState } from "react";
 
 const cardImages = [
@@ -86,11 +87,35 @@ export default function WinkRoleReveal({
   const getRoleIcon = (roleId) => {
     switch (roleId) {
       case "killer":
-        return "😉";
+        return (
+          <Image
+            src={"/images/killer.jpg"}
+            alt="polie"
+            width={200}
+            height={200}
+            className="rounded-full border-2 border-white"
+          />
+        );
       case "police":
-        return "👮";
+        return (
+          <Image
+            src={"/images/police.jpg"}
+            alt="polie"
+            width={200}
+            height={200}
+            className="rounded-full border-2 border-white"
+          />
+        );
       default:
-        return "👤";
+        return (
+          <Image
+            src={"/images/1.jpg"}
+            alt="polie"
+            width={200}
+            height={200}
+            className="rounded-full border-2 border-white"
+          />
+        );
     }
   };
 

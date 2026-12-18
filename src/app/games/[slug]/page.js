@@ -4,6 +4,7 @@ import MafiaGame from "@/component/templates/games/mafia/MafiaGame";
 import PantomimeGame from "@/component/templates/games/pantomime/PantomimeGame";
 import SpyGame from "@/component/templates/games/spy/SpyGame";
 import WinkGame from "@/component/templates/games/wink/WinkGame";
+import MindGame from "@/component/templates/games/mind-challenge/MindGame";
 import { notFound } from "next/navigation";
 
 const gameComponents = {
@@ -11,6 +12,7 @@ const gameComponents = {
   spy: SpyGame,
   pantomime: PantomimeGame,
   wink:WinkGame,
+  mindChallenge:MindGame
 };
 
 async function GameContent({ params }) {

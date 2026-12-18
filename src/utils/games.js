@@ -31,5 +31,13 @@ const games = [
     pic: "/images/spy.png",
     colorText: "#F5E8D0",
   },
+  {
+    id: 5,
+    slug: "mindChallenge",
+    title: "mindChallenge",
+    desc: "Bid, Think, Name, Win!",
+    pic: "/images/wink2.jpg",
+    colorText: "#172344",
+  },
 ];
 export default games;
